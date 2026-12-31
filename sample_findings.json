@@ -1,0 +1,1 @@
+{"findings":[{"rule":"web","type":"changed","field":"source"},{"rule":"legacy","type":"removed"},{"rule":"new","type":"added"},{"rule":"web","type":"changed","field":"log_end"},{"rule":"db","type":"unknown","field":"destination"}]}

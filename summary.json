@@ -1,0 +1,10 @@
+{
+  "total": 5,
+  "by_type": {
+    "added": 1,
+    "removed": 1,
+    "changed": 2,
+    "unknown": 1
+  },
+  "status": "review_required"
+}
